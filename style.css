@@ -1,0 +1,65 @@
+:root{
+  --bg:#0b0f14; --card:#121a24; --text:#e7eef8; --muted:#9fb0c3;
+  --line:#1f2b3a; --accent:#ffd54a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans JP",sans-serif;background:var(--bg);color:var(--text)}
+a{color:inherit}
+.container{max-width:1100px;margin:0 auto;padding:18px}
+.header{position:sticky;top:0;z-index:10;background:rgba(11,15,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 18px}
+.brand__link{text-decoration:none;font-weight:800;letter-spacing:.3px}
+.nav a{margin-left:14px;text-decoration:none;color:var(--muted)}
+.nav a[aria-current="page"]{color:var(--text);text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-top:12px}
+.hero__image{border:1px solid var(--line);border-radius:18px;min-height:260px;background:#0f1620 center/cover no-repeat}
+.hero__text{border:1px solid var(--line);border-radius:18px;padding:18px;background:linear-gradient(180deg, rgba(255,213,74,.12), rgba(18,26,36,1))}
+.hero__text h1{margin:0 0 10px;font-size:28px}
+.hero__actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+.section{margin-top:22px}
+.section__head{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.muted{color:var(--muted);font-size:14px}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.card{border:1px solid var(--line);background:var(--card);border-radius:16px;overflow:hidden;display:flex;gap:12px}
+.card__img{width:140px;min-height:140px;background:#0f1620 center/cover no-repeat;flex:0 0 140px}
+.card__body{padding:12px 12px 12px 0;flex:1}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.badge{font-size:12px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.card h3{margin:10px 0 6px}
+.card p{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.5}
+.card__actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+
+.btn{background:var(--accent);color:#222;border:0;border-radius:12px;padding:10px 12px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn--ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:focus{outline:2px solid #fff;outline-offset:2px}
+
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+input[type="search"], .agent__form input, select{
+  background:#0f1620;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:220px
+}
+
+.list{margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.listItem{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card)}
+.listItem__top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.rank{font-weight:900;color:var(--accent)}
+small{color:var(--muted)}
+
+.fab{position:fixed;right:18px;bottom:18px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:12px 14px;cursor:pointer}
+.agent{position:fixed;right:18px;bottom:74px;width:min(420px, calc(100vw - 36px));max-height:70vh;border:1px solid var(--line);border-radius:16px;background:var(--card);display:flex;flex-direction:column;overflow:hidden}
+.agent__header{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.iconBtn{background:transparent;border:0;color:var(--text);cursor:pointer;font-size:16px}
+.agent__body{padding:12px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.bubble{max-width:90%;padding:10px 12px;border-radius:14px;border:1px solid var(--line);font-size:14px;line-height:1.5}
+.bubble--me{align-self:flex-end;background:#0f1620}
+.bubble--bot{align-self:flex-start;background:#121a24}
+.agent__form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.agent__form input{flex:1;min-width:0}
+.agent__hint{padding:0 12px 12px 12px}
+
+@media (max-width: 860px){
+  .hero{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .card__img{width:120px;flex-basis:120px}
+}

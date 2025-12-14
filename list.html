@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ランキング一覧｜日本のビールレストラン</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <a href="./index.html" class="brand__link">🍺 Beer Restaurants Japan</a>
+    </div>
+    <nav class="nav">
+      <a href="./index.html">TOP10</a>
+      <a href="./list.html" aria-current="page">ランキング一覧</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section__head">
+        <h1>ランキング一覧</h1>
+        <p class="muted">検索・並び替えができます（データは data/shops.json）</p>
+      </div>
+
+      <div class="controls">
+        <input id="q" type="search" placeholder="店名/エリアで検索" />
+        <select id="sort">
+          <option value="rank">ランキング順</option>
+          <option value="voices">ポジティブな声が多い順</option>
+          <option value="sales">売上が多い順</option>
+          <option value="budgetLow">予算が安い順</option>
+        </select>
+      </div>
+
+      <ol id="list" class="list"></ol>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
